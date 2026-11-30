@@ -3,8 +3,3 @@ body {
     background-color: #3f1c26;
 }
 
-header {
-    display: flex;
-    justify-content: space-between;
-    justify-content: center;
-}
