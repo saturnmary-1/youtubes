@@ -4,3 +4,11 @@ body {
     padding: 10px 5px;
 }
 
+header {
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
